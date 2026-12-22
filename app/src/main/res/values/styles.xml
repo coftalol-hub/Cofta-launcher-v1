@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.CoftaLauncher" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#55D878</item>
+        <item name="android:statusBarColor">#0B100D</item>
+        <item name="android:navigationBarColor">#0B100D</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>
